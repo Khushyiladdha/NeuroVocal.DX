@@ -4,7 +4,7 @@
 
 Parkinson's is typically diagnosed after 60% of dopamine neurons are already destroyed. Vocal biomarkers — changes in jitter, shimmer, and pitch stability — appear years earlier. NeuroVocal.DX makes those biomarkers accessible through a voice recording and a browser.
 
-Built at a hackathon. Two tools, one disease, opposite ends of the patient journey.
+Two tools, one disease, opposite ends of the patient journey.
 
 <br>
 
