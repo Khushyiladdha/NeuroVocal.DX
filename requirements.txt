@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+praat-parselmouth
+xgboost
+pandas
+numpy
+scikit-learn
+httpx
